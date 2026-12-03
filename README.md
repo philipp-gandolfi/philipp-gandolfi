@@ -1,6 +1,6 @@
 # Philipp Gandolfi
 
-**Freight forwarding operations · AI process automation** · Basel, Switzerland
+**Logistics operations · Third-party coordination · Process improvement & AI automation** · Basel, Switzerland
 
 I spent more than ten years in international freight forwarding: ocean and air freight, customs, pricing, and five years as a key account manager coordinating overseas agents from quote to billing. As an independent researcher and writer (Gandolfi Insight), I now turn that experience into process standards and AI-assisted reference software.
 
