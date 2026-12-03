@@ -1,6 +1,10 @@
 # Philipp Gandolfi
 
-**Logistics operations · Third-party coordination · Process improvement & AI automation** · Basel, Switzerland
+**Logistics operations · Third-party coordination · Process improvement & AI automation**
+
+Open to: Logistics & Supply Chain Program Management · Process Improvement · AI Operations  
+Basel, Switzerland · open to relocation to the US  
+[philipp.gandolfi@gmail.com](mailto:philipp.gandolfi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/grinderxxi)
 
 I spent more than ten years in international freight forwarding: ocean and air freight, customs, pricing, and five years as a key account manager coordinating overseas agents from quote to billing. As an independent researcher and writer (Gandolfi Insight), I now turn that experience into process standards and AI-assisted reference software.
 
@@ -11,6 +15,18 @@ A 93-page board paper on how a board sets goals, decision rights and the terms f
 - **The rule.** Every business object gets a home: one place where its facts count, one person who answers for it, one defined way to change it.
 - **The ask.** One ocean import lane, 120 days, and a rule signed before launch that decides whether the pilot continues.
 - **The honest limit.** Everything is tested on model data. Nothing has run in a live company environment yet, and the paper says so.
+- **Try it.** The [Freight Order Demo](https://github.com/philipp-gandolfi/freight-order-demo) runs two of the modules on one model order in five minutes.
+
+## Projects
+
+One question runs through every project here: what has to be true before work moves on?
+
+**Freight operations**
+
+- [Freight Order Demo](https://github.com/philipp-gandolfi/freight-order-demo) · `alpha` · Shows how one order reference carries from quote to order to handoff, and how a missing customs release stops the handoff.
+- [cw1kit](https://github.com/philipp-gandolfi/cw1kit) · `alpha` · Checks a freight system's event export against an open contract and says, line by line, which rule was broken.
+
+In progress: Carrier Exception Demo · CargoVault KPI Reconciliation · Claims Ledger Check · AI Release Review Benchmark · Ahead Layer Compiler · Hofrechner Schweiz · Engineering Verification Lab · Expected Goals Calibration Lab
 
 ## How I work
 
