@@ -25,8 +25,13 @@ One question runs through every project here: what has to be true before work mo
 
 - [Freight Order Demo](https://github.com/philipp-gandolfi/freight-order-demo) · `alpha` · Shows how one order reference carries from quote to order to handoff, and how a missing customs release stops the handoff.
 - [cw1kit](https://github.com/philipp-gandolfi/cw1kit) · `alpha` · Checks a freight system's event export against an open contract and says, line by line, which rule was broken.
+- [Carrier Exception Demo](https://github.com/philipp-gandolfi/carrier-exception-demo) · `alpha` · Shows, for three everyday air-freight exceptions, the channel, the owner, the missing document and the next step.
 
-In progress: Carrier Exception Demo · CargoVault KPI Reconciliation · Claims Ledger Check · AI Release Review Benchmark · Ahead Layer Compiler · Hofrechner Schweiz · Engineering Verification Lab · Expected Goals Calibration Lab
+**Verification & governance**
+
+- [Claims Ledger Check](https://github.com/philipp-gandolfi/claims-ledger-check) · `alpha` · A GitHub Action that stops a report from saying more than its evidence allows.
+
+In progress: CargoVault KPI Reconciliation · AI Release Review Benchmark · Ahead Layer Compiler · Hofrechner Schweiz · Engineering Verification Lab · Expected Goals Calibration Lab
 
 ## How I work
 
