@@ -2,7 +2,7 @@
 
 **Freight forwarding operations · AI process automation** · Basel, Switzerland
 
-I spent more than ten years in international freight forwarding: ocean and air freight, customs, pricing, and five years as a key account manager coordinating overseas agents from quote to billing. Through my one-person practice, Gandolfi Insight, I now turn that experience into process standards and working software.
+I spent more than ten years in international freight forwarding: ocean and air freight, customs, pricing, and five years as a key account manager coordinating overseas agents from quote to billing. As an independent researcher and writer (Gandolfi Insight), I now turn that experience into process standards and AI-assisted reference software.
 
 ## Featured: [Control Before Scale](https://github.com/philipp-gandolfi/control-before-scale)
 
@@ -14,14 +14,14 @@ A 93-page board paper on how a board sets goals, decision rights and the terms f
 
 ## How I work
 
-I specify the process and its acceptance tests, build with AI coding assistants (Claude, ChatGPT, Grok), have the models red-team each other's output, and accept only what passes its tests.
+My role is to translate operational requirements into process specifications, decision rules and acceptance criteria. I use AI coding assistants (Claude, ChatGPT, Grok) to implement reference modules and cross-model reviews to challenge their output. Acceptance is based on defined tests. External validation and production readiness remain separate steps.
 
 ## Tools
 
 | | |
 |---|---|
 | **Operations** | Ocean and air freight, customs, agent coordination, rate negotiation, process mapping |
-| **Systems** | CargoWise One, Microsoft 365 and Graph, Excel and Power Query, Access/VBA |
+| **Systems** | SAP and CargoWise One (ERP), Microsoft 365 and Graph, Excel and Power Query, Access/VBA |
 | **Engineering practice** | Python and TypeScript (AI-assisted), pytest, Hypothesis, mutation testing, Gherkin acceptance tests |
 
 ## Contact
