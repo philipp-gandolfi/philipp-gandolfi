@@ -32,7 +32,11 @@ One question runs through every project here: what has to be true before work mo
 
 - [Claims Ledger Check](https://github.com/philipp-gandolfi/claims-ledger-check) · `alpha` · A GitHub Action that stops a report from saying more than its evidence allows.
 
-In progress: AI Release Review Benchmark · Ahead Layer Compiler · Hofrechner Schweiz · Engineering Verification Lab · Expected Goals Calibration Lab
+**Same method, other domains**
+
+- [Engineering Verification Lab](https://github.com/philipp-gandolfi/engineering-verification-lab) · `alpha` · A beam solver checked against closed-form references on three grids, with two deliberate faults the checks must catch.
+
+In progress: AI Release Review Benchmark · Ahead Layer Compiler · Hofrechner Schweiz · Expected Goals Calibration Lab
 
 ## How I work
 
