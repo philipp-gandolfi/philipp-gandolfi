@@ -35,8 +35,9 @@ One question runs through every project here: what has to be true before work mo
 **Same method, other domains**
 
 - [Engineering Verification Lab](https://github.com/philipp-gandolfi/engineering-verification-lab) · `alpha` · A beam solver checked against closed-form references on three grids, with two deliberate faults the checks must catch.
+- [Expected Goals Calibration Lab](https://github.com/philipp-gandolfi/expected-goals-calibration-lab) · `alpha` · A simple xG model trained on earlier matches and checked for calibration on later ones, on public Wyscout data.
 
-In progress: AI Release Review Benchmark · Ahead Layer Compiler · Hofrechner Schweiz · Expected Goals Calibration Lab
+In progress: AI Release Review Benchmark · Ahead Layer Compiler · Hofrechner Schweiz
 
 ## How I work
 
