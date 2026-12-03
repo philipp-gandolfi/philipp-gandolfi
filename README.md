@@ -34,10 +34,11 @@ One question runs through every project here: what has to be true before work mo
 
 **Same method, other domains**
 
+- [Ahead Layer Compiler](https://github.com/philipp-gandolfi/ahead-layer-compiler) · `prototype` · Compiles a coaching staff's own game-plan restrictions onto every page that holds the same call; unknown stays unknown, contradictions are withheld.
 - [Engineering Verification Lab](https://github.com/philipp-gandolfi/engineering-verification-lab) · `alpha` · A beam solver checked against closed-form references on three grids, with two deliberate faults the checks must catch.
 - [Expected Goals Calibration Lab](https://github.com/philipp-gandolfi/expected-goals-calibration-lab) · `alpha` · A simple xG model trained on earlier matches and checked for calibration on later ones, on public Wyscout data.
 
-In progress: AI Release Review Benchmark · Ahead Layer Compiler · Hofrechner Schweiz
+In progress: AI Release Review Benchmark · Hofrechner Schweiz
 
 ## How I work
 
