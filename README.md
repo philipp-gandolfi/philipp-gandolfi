@@ -1,12 +1,14 @@
 # Philipp Gandolfi
 
-**Logistics operations · Third-party coordination · Process improvement & AI automation**
+**Freight operations · Process controls · AI-assisted automation**
 
 Open to: Logistics & Supply Chain Program Management · Process Improvement · AI Operations  
 Basel, Switzerland · open to relocation to the US  
 [philipp.gandolfi@gmail.com](mailto:philipp.gandolfi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/grinderxxi)
 
 I spent more than ten years in international freight forwarding: ocean and air freight, customs, pricing, and five years as a key account manager coordinating overseas agents from quote to billing. As an independent researcher and writer (Gandolfi Insight), I now turn that experience into process standards and AI-assisted reference software.
+
+One question runs through all of it: what has to be true before work – and money – moves? The same field definitions and checks that hold a freight order to its documents also hold an invoice to its dates.
 
 ## Featured: [Control Before Scale](https://github.com/philipp-gandolfi/control-before-scale)
 
@@ -19,8 +21,6 @@ A 93-page board paper on how a board sets goals, decision rights and the terms f
 
 ## Projects
 
-One question runs through every project here: what has to be true before work moves on?
-
 **Freight operations**
 
 - [Freight Order Demo](https://github.com/philipp-gandolfi/freight-order-demo) · `alpha` · Shows how one order reference carries from quote to order to handoff, and how a missing customs release stops the handoff.
@@ -28,19 +28,27 @@ One question runs through every project here: what has to be true before work mo
 - [CargoVault KPI Reconciliation](https://github.com/philipp-gandolfi/cargovault-kpi-reconciliation) · `alpha` · Recomputes a forwarder's twelve monthly CEO figures twice and traces every figure that differs from the released report to the input line behind it.
 - [Carrier Exception Demo](https://github.com/philipp-gandolfi/carrier-exception-demo) · `alpha` · Shows, for three everyday air-freight exceptions, the channel, the owner, the missing document and the next step.
 
+**Invoice and payment controls**
+
+- [invoice-clock](https://github.com/philipp-gandolfi/invoice-clock) · `alpha` · Applies the same field definitions and validation to invoice dates: checks the dates behind a payment export line by line, labels each stretch from invoice to payment and prices every day of waiting. Try it on a synthetic payment export, or compare an early-payment fee in the [browser calculator](https://philipp-gandolfi.github.io/invoice-clock/).
+- [What waiting costs Chicago](https://github.com/philipp-gandolfi/invoice-clock/tree/main/case-studies/chicago-2026) · `case study` · In August 2026, the City's inspector general found that its records could not show whether it met its goal of paying contractors within 30 days of receiving a complete and accurate invoice. What an open data contract for invoice dates would measure, with every fact held to its source.
+
 **Verification & governance**
 
-- [Claims Ledger Check](https://github.com/philipp-gandolfi/claims-ledger-check) · `alpha` · A GitHub Action that stops a report from saying more than its evidence allows.
+- [Claims Ledger Check](https://github.com/philipp-gandolfi/claims-ledger-check) · `alpha` · A GitHub Action that checks claim references, source entries and prohibited wording in reports.
 
 **Public-sector data quality**
 
 - [Basel traffic counts: daylight-saving review](case-studies/basel-traffic-counts-dst/) · `review` · Ran Open Data Basel-Stadt's own processing step against an open pull request before merge: the change fixes the autumn hour but would create negative intervals and rename the yearly files. Proposed a small fix with a nine-case regression test; awaiting the team's response.
 
-**Same method, other domains**
+<details>
+<summary><b>Same method, other domains</b></summary>
 
 - [Ahead Layer Compiler](https://github.com/philipp-gandolfi/ahead-layer-compiler) · `prototype` · Compiles a coaching staff's own game-plan restrictions onto every page that holds the same call; unknown stays unknown, contradictions are withheld.
 - [Engineering Verification Lab](https://github.com/philipp-gandolfi/engineering-verification-lab) · `alpha` · A beam solver checked against closed-form references on three grids, with two deliberate faults the checks must catch.
 - [Expected Goals Calibration Lab](https://github.com/philipp-gandolfi/expected-goals-calibration-lab) · `alpha` · A simple xG model trained on earlier matches and checked for calibration on later ones, on public Wyscout data.
+
+</details>
 
 In progress: AI Release Review Benchmark · Hofrechner Schweiz
 
@@ -54,6 +62,7 @@ My role is to translate operational requirements into process specifications, de
 |---|---|
 | **Operations** | Ocean and air freight, customs, agent coordination, rate negotiation, process mapping |
 | **Systems** | SAP and CargoWise One (ERP), Microsoft 365 and Graph, Excel and Power Query, Access/VBA |
+| **Finance operations** | Accounts payable timelines, early-payment pricing, prompt-payment metrics |
 | **Engineering practice** | Python and TypeScript (AI-assisted), pytest, Hypothesis, mutation testing, Gherkin acceptance tests |
 
 ## Contact
