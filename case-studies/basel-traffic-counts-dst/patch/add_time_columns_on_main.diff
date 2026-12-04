@@ -1,0 +1,51 @@
+--- a/mobilitaet_verkehrszaehldaten/etl.py
++++ b/mobilitaet_verkehrszaehldaten/etl.py
+@@ -30,6 +30,32 @@
+         conn.close()
+ 
+ 
++def add_time_columns(data):
++    """Add UTC interval bounds and local calendar fields to the hourly counts.
++
++    The counting stations deliver local wall-clock time (Europe/Zurich, with DST):
++    - TimeTo "00:00" closes the last hour of a day and therefore belongs to the next calendar day.
++    - Autumn: the repeated hour is delivered as one row 02:00-03:00 that contains both hours
++      (dataset 100013 description), so it spans 120 minutes in UTC.
++    - Spring: 02:00-03:00 does not exist locally; DateTimeFrom stays NaT so the row remains visible.
++    Calendar fields (Year ... DayOfYear) stay in local time, exactly as published before.
++    """
++    local_from = pd.to_datetime(data["Date"] + " " + data["TimeFrom"], format="%d.%m.%Y %H:%M")
++    local_to = pd.to_datetime(data["Date"] + " " + data["TimeTo"], format="%d.%m.%Y %H:%M")
++    local_to += pd.to_timedelta(data["TimeTo"].eq("00:00").astype(int), unit="D")
++    zurich_from = local_from.dt.tz_localize("Europe/Zurich", ambiguous=True, nonexistent="NaT")
++    zurich_to = local_to.dt.tz_localize("Europe/Zurich", ambiguous=True, nonexistent="shift_forward")
++    data["DateTimeFrom"] = zurich_from.dt.tz_convert("UTC")
++    data["DateTimeTo"] = zurich_to.dt.tz_convert("UTC")
++    data["Year"] = local_from.dt.year
++    data["Month"] = local_from.dt.month
++    data["Day"] = local_from.dt.day
++    data["Weekday"] = local_from.dt.weekday
++    data["HourFrom"] = local_from.dt.hour
++    data["DayOfYear"] = local_from.dt.dayofyear
++    return data
++
++
+ def parse_truncate(path, filename):
+     path_to_orig_file = os.path.join(path, filename)
+     path_to_copied_file = os.path.join("data", filename)
+@@ -52,14 +78,7 @@
+         },
+     )
+     logging.info(f"Processing {path_to_copied_file}...")
+-    data["DateTimeFrom"] = pd.to_datetime(data["Date"] + " " + data["TimeFrom"], format="%d.%m.%Y %H:%M")
+-    data["DateTimeTo"] = data["DateTimeFrom"] + pd.Timedelta(hours=1)
+-    data["Year"] = data["DateTimeFrom"].dt.year
+-    data["Month"] = data["DateTimeFrom"].dt.month
+-    data["Day"] = data["DateTimeFrom"].dt.day
+-    data["Weekday"] = data["DateTimeFrom"].dt.weekday
+-    data["HourFrom"] = data["DateTimeFrom"].dt.hour
+-    data["DayOfYear"] = data["DateTimeFrom"].dt.dayofyear
++    data = add_time_columns(data)
+ 
+     # 'LSA_Count.csv'
+     if "LSA" in filename:
