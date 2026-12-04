@@ -39,6 +39,8 @@ A 93-page board paper on how a board sets goals, decision rights and the terms f
 
 **Public-sector data quality**
 
+- [tax-bill-clock](https://github.com/philipp-gandolfi/tax-bill-clock) · `alpha` · Checks the public dates behind Cook County's property tax bills line by line, from the assessment notice to the second bill, for all 38 townships since 2018. Every date names its source and says whether it was scheduled or documented. Browse the [timeline](https://philipp-gandolfi.github.io/tax-bill-clock/).
+- [Every tax bill has a clock](https://github.com/philipp-gandolfi/tax-bill-clock/tree/main/case-study) · `case study` · For tax year 2025, 88 days passed between the Board of Review's last township transmittal and the mailing of the second bill. What the public calendars show for each year, with every fact held to its source.
 - [Basel traffic counts: daylight-saving review](case-studies/basel-traffic-counts-dst/) · `review` · Ran Open Data Basel-Stadt's own processing step against an open pull request before merge: the change fixes the autumn hour but would create negative intervals and rename the yearly files. Proposed a small fix with a nine-case regression test; awaiting the team's response.
 
 <details>
