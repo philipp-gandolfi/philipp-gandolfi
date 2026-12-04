@@ -1,0 +1,29 @@
+{
+  "source": "Kanton Basel-Stadt, Amt für Mobilität / Open Data Basel-Stadt, dataset 100013 'Verkehrszähldaten Velos und Fussgänger' (data.bs.ch, terms: open use, source required)",
+  "api": "https://data.bs.ch/api/explore/v2.1/catalog/datasets/100013/records",
+  "retrieved": "2026-12-04, about 08:15 CET, public API, no login",
+  "site": "815 Mittlere Rheinbrücke, direction 'Mittlere Rheinbrücke Schifflände', lane S1, Fussgänger",
+  "notes": [
+    "Only time fields and flags are recorded here; totals only where they show the substitute value.",
+    "29.03.2026 returned total_count 24 for this site, although the dataset description says the spring changeover day has 23 hours."
+  ],
+  "rows": [
+    {"date": "03.02.2026", "timefrom": "00:00", "timeto": "01:00", "datetimefrom": "2026-02-02T23:00:00+00:00", "datetimeto": "2026-02-03T00:00:00+00:00", "valuesedited": 0},
+    {"date": "03.02.2026", "timefrom": "23:00", "timeto": "00:00", "datetimefrom": "2026-02-03T22:00:00+00:00", "datetimeto": "2026-02-03T23:00:00+00:00", "valuesedited": 0},
+    {"date": "30.03.2025", "timefrom": "01:00", "timeto": "02:00", "datetimefrom": "2025-03-30T00:00:00+00:00", "datetimeto": "2025-03-30T01:00:00+00:00", "valuesedited": 0},
+    {"date": "30.03.2025", "timefrom": "02:00", "timeto": "03:00", "datetimefrom": "2025-03-30T01:00:00+00:00", "datetimeto": "2025-03-30T01:00:00+00:00", "valuesedited": 1, "total": 82},
+    {"date": "30.03.2025", "timefrom": "03:00", "timeto": "04:00", "datetimefrom": "2025-03-30T01:00:00+00:00", "datetimeto": "2025-03-30T02:00:00+00:00", "valuesedited": 0},
+    {"date": "29.03.2026", "timefrom": "01:00", "timeto": "02:00", "datetimefrom": "2026-03-29T00:00:00+00:00", "datetimeto": "2026-03-29T01:00:00+00:00", "valuesedited": 0},
+    {"date": "29.03.2026", "timefrom": "02:00", "timeto": "03:00", "datetimefrom": "2026-03-29T01:00:00+00:00", "datetimeto": "2026-03-29T01:00:00+00:00", "valuesedited": 1, "total": 80},
+    {"date": "29.03.2026", "timefrom": "03:00", "timeto": "04:00", "datetimefrom": "2026-03-29T01:00:00+00:00", "datetimeto": "2026-03-29T02:00:00+00:00", "valuesedited": 0},
+    {"date": "29.03.2026", "timefrom": "23:00", "timeto": "00:00", "datetimefrom": "2026-03-29T21:00:00+00:00", "datetimeto": "2026-03-29T22:00:00+00:00", "valuesedited": 0},
+    {"date": "26.10.2025", "timefrom": "00:00", "timeto": "01:00", "datetimefrom": "2025-10-25T22:00:00+00:00", "datetimeto": "2025-10-25T23:00:00+00:00", "valuesedited": 0},
+    {"date": "26.10.2025", "timefrom": "01:00", "timeto": "02:00", "datetimefrom": "2025-10-25T23:00:00+00:00", "datetimeto": "2025-10-26T01:00:00+00:00", "valuesedited": 0},
+    {"date": "26.10.2025", "timefrom": "02:00", "timeto": "03:00", "datetimefrom": "2025-10-26T01:00:00+00:00", "datetimeto": "2025-10-26T02:00:00+00:00", "valuesedited": 0},
+    {"date": "26.10.2025", "timefrom": "03:00", "timeto": "04:00", "datetimefrom": "2025-10-26T02:00:00+00:00", "datetimeto": "2025-10-26T03:00:00+00:00", "valuesedited": 0},
+    {"date": "25.10.2026", "timefrom": "00:00", "timeto": "01:00", "datetimefrom": "2026-10-24T22:00:00+00:00", "datetimeto": "2026-10-24T23:00:00+00:00", "valuesedited": 0},
+    {"date": "25.10.2026", "timefrom": "01:00", "timeto": "02:00", "datetimefrom": "2026-10-24T23:00:00+00:00", "datetimeto": "2026-10-25T01:00:00+00:00", "valuesedited": 0},
+    {"date": "25.10.2026", "timefrom": "02:00", "timeto": "03:00", "datetimefrom": "2026-10-25T01:00:00+00:00", "datetimeto": "2026-10-25T02:00:00+00:00", "valuesedited": 0},
+    {"date": "25.10.2026", "timefrom": "03:00", "timeto": "04:00", "datetimefrom": "2026-10-25T02:00:00+00:00", "datetimeto": "2026-10-25T03:00:00+00:00", "valuesedited": 0}
+  ]
+}

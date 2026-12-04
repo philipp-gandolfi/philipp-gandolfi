@@ -32,6 +32,10 @@ One question runs through every project here: what has to be true before work mo
 
 - [Claims Ledger Check](https://github.com/philipp-gandolfi/claims-ledger-check) · `alpha` · A GitHub Action that stops a report from saying more than its evidence allows.
 
+**Public-sector data quality**
+
+- [Basel traffic counts: daylight-saving review](case-studies/basel-traffic-counts-dst/) · `review` · Ran Open Data Basel-Stadt's own processing step against an open pull request before merge: the change fixes the autumn hour but would create negative intervals and rename the yearly files. Proposed a small fix with a nine-case regression test; awaiting the team's response.
+
 **Same method, other domains**
 
 - [Ahead Layer Compiler](https://github.com/philipp-gandolfi/ahead-layer-compiler) · `prototype` · Compiles a coaching staff's own game-plan restrictions onto every page that holds the same call; unknown stays unknown, contradictions are withheld.
