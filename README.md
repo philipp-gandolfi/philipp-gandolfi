@@ -26,7 +26,8 @@ A 93-page board paper on how a board sets goals, decision rights and the terms f
 *Make it work. Make it right. Make it fast.* The same discipline as Control Before Scale, applied to software performance: measure the baseline, remodel the bottleneck, prove the gain.
 
 - **First module.** One fsync per order becomes group commit: 21.6× more durable orders per second on the same machine, with the same durability promise.
-- **Try it.** One command runs both designs side by side, in a codespace or on your own machine.
+- **Second module.** Row-by-row stock reservations in PostgreSQL become one batched call: 3.9× more orders per second and 86% less CPU per order, with the same reservation contract, verified against the database after every run.
+- **Try it.** One command runs a module's designs side by side, in a codespace or on your own machine.
 
 ## Projects
 
