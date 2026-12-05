@@ -6,6 +6,8 @@ Open to: Logistics & Supply Chain Program Management · Process Improvement · A
 Basel, Switzerland · open to relocation to the US  
 [philipp.gandolfi@gmail.com](mailto:philipp.gandolfi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/grinderxxi)
 
+**Try it without installing anything:** the code projects below open in GitHub Codespaces with one click. Start with the [Freight Order Demo](https://github.com/philipp-gandolfi/freight-order-demo).
+
 I spent more than ten years in international freight forwarding: ocean and air freight, customs, pricing, and five years as a key account manager coordinating overseas agents from quote to billing. As an independent researcher and writer (Gandolfi Insight), I now turn that experience into process standards and AI-assisted reference software.
 
 One question runs through all of it: what has to be true before work – and money – moves? The same field definitions and checks that hold a freight order to its documents also hold an invoice to its dates.
@@ -18,6 +20,13 @@ A 93-page board paper on how a board sets goals, decision rights and the terms f
 - **The ask.** One ocean import lane, 120 days, and a rule signed before launch that decides whether the pilot continues.
 - **The honest limit.** Everything is tested on model data. Nothing has run in a live company environment yet, and the paper says so.
 - **Try it.** The [Freight Order Demo](https://github.com/philipp-gandolfi/freight-order-demo) runs two of the modules on one model order in five minutes.
+
+## Also featured: [make-it-fast](https://github.com/philipp-gandolfi/make-it-fast)
+
+*Make it work. Make it right. Make it fast.* The same discipline as Control Before Scale, applied to software performance: measure the baseline, remodel the bottleneck, prove the gain.
+
+- **First module.** One fsync per order becomes group commit: 21.6× more durable orders per second on the same machine, with the same durability promise.
+- **Try it.** One command runs both designs side by side, in a codespace or on your own machine.
 
 ## Projects
 
