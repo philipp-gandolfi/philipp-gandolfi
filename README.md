@@ -42,6 +42,8 @@ A 93-page board paper on how a board sets goals, decision rights and the terms f
 
 - [invoice-clock](https://github.com/philipp-gandolfi/invoice-clock) · `alpha` · Applies the same field definitions and validation to invoice dates: checks the dates behind a payment export line by line, labels each stretch from invoice to payment and prices every day of waiting. Try it on a synthetic payment export, or compare an early-payment fee in the [browser calculator](https://philipp-gandolfi.github.io/invoice-clock/).
 - [What waiting costs Chicago](https://github.com/philipp-gandolfi/invoice-clock/tree/main/case-studies/chicago-2026) · `case study` · In August 2026, the City's inspector general found that its records could not show whether it met its goal of paying contractors within 30 days of receiving a complete and accurate invoice. What an open data contract for invoice dates would measure, with every fact held to its source.
+- [Who waits in Los Angeles](https://github.com/philipp-gandolfi/invoice-clock/tree/main/case-studies/los-angeles-2026) · `case study` · A source-checked account of invoice dates, provider advances and monthly contract aging in Los Angeles, with an open data contract and a clearly labeled synthetic demonstration.
+- [The 31st day](https://github.com/philipp-gandolfi/invoice-clock/tree/main/case-studies/houston-2026) · `case study` · Reads the Texas prompt-payment clock for Houston and Harris County: the statutory overdue day and interest per invoice, separate stretches before and after the hand-off, and the waits a published payment calendar sets by itself.
 
 **Verification & governance**
 
