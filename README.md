@@ -6,7 +6,14 @@ Open to: Logistics & Supply Chain Program Management · Process Improvement · A
 Basel, Switzerland · open to relocation to the US  
 [philipp.gandolfi@gmail.com](mailto:philipp.gandolfi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/grinderxxi)
 
-**Try it without installing anything:** the code projects below open in GitHub Codespaces with one click. Start with the [Freight Order Demo](https://github.com/philipp-gandolfi/freight-order-demo).
+**Try it in your browser. No install, no account:**
+
+- [invoice-clock](https://philipp-gandolfi.github.io/invoice-clock/): what waiting and early payment really cost. Case studies for Chicago, Los Angeles and Houston.
+- [tax-bill-clock](https://philipp-gandolfi.github.io/tax-bill-clock/): Cook County's public dates, from the township notices to the second property tax bill.
+- [permit-clock](https://philipp-gandolfi.github.io/permit-clock/): San Francisco's permit dates, measured month by month from application to issuance.
+- [free-time-clock](https://philipp-gandolfi.github.io/free-time-clock/): a demurrage and detention free-time policy, replayed from the event dates. Synthetic data.
+
+Each page lives in its repository under Apache 2.0, and the tests run on every push to main. The code projects below also open in GitHub Codespaces with one click.
 
 I spent more than ten years in international freight forwarding: ocean and air freight, customs, pricing, and five years as a key account manager coordinating overseas agents from quote to billing. As an independent researcher and writer (Gandolfi Insight), I now turn that experience into process standards and AI-assisted reference software.
 
@@ -37,7 +44,7 @@ A 93-page board paper on how a board sets goals, decision rights and the terms f
 - [cw1kit](https://github.com/philipp-gandolfi/cw1kit) · `alpha` · Checks a freight system's event export against an open contract and says, line by line, which rule was broken.
 - [CargoVault KPI Reconciliation](https://github.com/philipp-gandolfi/cargovault-kpi-reconciliation) · `alpha` · Recomputes a forwarder's twelve monthly CEO figures twice and traces every figure that differs from the released report to the input line behind it.
 - [Carrier Exception Demo](https://github.com/philipp-gandolfi/carrier-exception-demo) · `alpha` · Shows, for three everyday air-freight exceptions, the channel, the owner, the missing document and the next step.
-- [free-time-clock](https://github.com/philipp-gandolfi/free-time-clock) · `alpha` · Checks demurrage and detention invoice records line by line, names the rule behind each finding and replays a supplied free-time policy from event dates.
+- [free-time-clock](https://github.com/philipp-gandolfi/free-time-clock) · `alpha` · Checks demurrage and detention invoice records line by line, names the rule behind each finding and replays a supplied free-time policy from event dates. Try the [policy calculator](https://philipp-gandolfi.github.io/free-time-clock/).
 
 **Invoice and payment controls**
 
@@ -54,9 +61,9 @@ A 93-page board paper on how a board sets goals, decision rights and the terms f
 
 - [tax-bill-clock](https://github.com/philipp-gandolfi/tax-bill-clock) · `alpha` · Checks the public dates behind Cook County's property tax bills line by line, from the assessment notice to the second bill, for all 38 townships since 2018. Every date names its source and says whether it was scheduled or documented. Browse the [timeline](https://philipp-gandolfi.github.io/tax-bill-clock/).
 - [Every tax bill has a clock](https://github.com/philipp-gandolfi/tax-bill-clock/tree/main/case-study) · `case study` · For tax year 2025, 88 days passed between the Board of Review's last township transmittal and the mailing of the second bill. What the public calendars show for each year, with every fact held to its source.
-- [permit-clock](https://github.com/philipp-gandolfi/permit-clock) · `alpha` · Checks San Francisco's public permit dates line by line and labels each monthly interval with its endpoints, day basis and exclusions. Includes an open data contract, reproducible reports and the case study [Two days, two clocks](https://github.com/philipp-gandolfi/permit-clock/tree/main/case-studies/san-francisco-2026).
+- [permit-clock](https://github.com/philipp-gandolfi/permit-clock) · `alpha` · Checks San Francisco's public permit dates line by line and labels each monthly interval with its endpoints, day basis and exclusions. Includes an open data contract, reproducible reports and the case study [Two days, two clocks](https://github.com/philipp-gandolfi/permit-clock/tree/main/case-studies/san-francisco-2026). Browse the [monthly tables](https://philipp-gandolfi.github.io/permit-clock/).
 - [Same fire, four clocks](https://github.com/philipp-gandolfi/permit-clock/tree/main/case-studies/la-fire-rebuild-2025) · `case study` · Sets the published rebuild permit figures of Los Angeles County, the City of Los Angeles, Malibu, Pasadena and the state side by side, with what each states about itself, and offers shared definitions.
-- [Basel traffic counts: daylight-saving review](case-studies/basel-traffic-counts-dst/) · `review` · Ran Open Data Basel-Stadt's own processing step against an open pull request before merge: the change fixes the autumn hour but would create negative intervals and rename the yearly files. Proposed a small fix with a nine-case regression test; awaiting the team's response.
+- [Basel traffic counts: daylight-saving review](https://github.com/philipp-gandolfi/philipp-gandolfi/tree/main/case-studies/basel-traffic-counts-dst) · `review` · Ran Open Data Basel-Stadt's own processing step against an open pull request before merge: the change fixes the autumn hour but would create negative intervals and rename the yearly files. Proposed a small fix with a nine-case regression test; awaiting the team's response.
 
 <details>
 <summary><b>Same method, other domains</b></summary>
