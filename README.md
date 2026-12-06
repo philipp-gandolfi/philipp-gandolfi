@@ -1,23 +1,19 @@
 # Philipp Gandolfi
 
-**Freight operations · Process controls · AI-assisted automation**
+**Freight document checks: find the charge that does not follow from the facts, before it is paid.**
 
-Open to: Logistics & Supply Chain Program Management · Process Improvement · AI Operations  
-Basel, Switzerland · open to relocation to the US  
-[philipp.gandolfi@gmail.com](mailto:philipp.gandolfi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/grinderxxi)
+More than ten years in international freight forwarding: ocean and air freight, customs, pricing and key accounts. I write down the rules a freight document has to meet and test them in open code. Basel, Switzerland · open to relocation to the US.
 
-**Try it in your browser. No install, no account:**
+### Start here: demurrage and detention invoices
 
-- [invoice-clock](https://philipp-gandolfi.github.io/invoice-clock/): what waiting and early payment really cost. Case studies for Chicago, Los Angeles and Houston.
-- [tax-bill-clock](https://philipp-gandolfi.github.io/tax-bill-clock/): Cook County's public dates, from the township notices to the second property tax bill.
-- [permit-clock](https://philipp-gandolfi.github.io/permit-clock/): San Francisco's permit dates, measured month by month from application to issuance.
-- [free-time-clock](https://philipp-gandolfi.github.io/free-time-clock/): a demurrage and detention free-time policy, replayed from the event dates. Synthetic data.
+A D&D invoice is right only if its charge days follow from the container's events and the agreed free time. [free-time-clock](https://github.com/philipp-gandolfi/free-time-clock) checks the dates and information behind each invoice line, replays the free-time policy from the event dates and names the rule behind every finding. Apache 2.0, standard-library Python, synthetic data.
 
-Each page lives in its repository under Apache 2.0, and the tests run on every push to main. The code projects below also open in GitHub Codespaces with one click.
+- **Try it, no install:** the [free-time calculator](https://philipp-gandolfi.github.io/free-time-clock/) in your browser, or three commands in a [codespace](https://codespaces.new/philipp-gandolfi/free-time-clock?quickstart=1).
+- **Pilot with your data:** one lane and one month of D&D invoices with their container events. You get a line-by-line check report and a call about what it shows. Write to [philipp.gandolfi@gmail.com](mailto:philipp.gandolfi@gmail.com).
 
-I spent more than ten years in international freight forwarding: ocean and air freight, customs, pricing, and five years as a key account manager coordinating overseas agents from quote to billing. As an independent researcher and writer (Gandolfi Insight), I now turn that experience into process standards and AI-assisted reference software.
+The same method checks invoice payment dates ([invoice-clock](https://github.com/philipp-gandolfi/invoice-clock)) and freight order handoffs ([Freight Order Demo](https://github.com/philipp-gandolfi/freight-order-demo)).
 
-One question runs through all of it: what has to be true before work – and money – moves? The same field definitions and checks that hold a freight order to its documents also hold an invoice to its dates.
+Also open to roles in logistics program management and AI operations · [LinkedIn](https://www.linkedin.com/in/grinderxxi)
 
 ## Featured: [Control Before Scale](https://github.com/philipp-gandolfi/control-before-scale)
 
