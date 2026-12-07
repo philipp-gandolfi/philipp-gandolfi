@@ -10,6 +10,7 @@ A D&D invoice is right only if its charge days follow from the container's event
 
 - **Try it, no install:** the [free-time calculator](https://philipp-gandolfi.github.io/free-time-clock/) in your browser, or three commands in a [codespace](https://codespaces.new/philipp-gandolfi/free-time-clock?quickstart=1).
 - **Pilot with your data:** one lane and one month of D&D invoices with their container events. You get a line-by-line check report and a call about what it shows. Write to [philipp.gandolfi@gmail.com](mailto:philipp.gandolfi@gmail.com).
+- **For forwarders:** check the D&D invoices you receive before you pay them, and the ones you bill onward as an NVOCC before they go out. For onward invoices, the 30-day clock starts when the upstream invoice is issued. An [independent mapping proposal](https://github.com/philipp-gandolfi/free-time-clock/tree/main/examples/cw1kit-mapping) shows, on synthetic data, how a CargoWise milestone export would feed the check. It is not an official integration.
 
 The same method checks invoice payment dates ([invoice-clock](https://github.com/philipp-gandolfi/invoice-clock)) and freight order handoffs ([Freight Order Demo](https://github.com/philipp-gandolfi/freight-order-demo)).
 
